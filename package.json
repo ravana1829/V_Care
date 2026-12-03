@@ -1,0 +1,14 @@
+{
+  "name": "v-care",
+  "version": "0.2.0",
+  "description": "V CARE healthcare web platform - MVP (bilingual English / Tamil)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/smoke.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
